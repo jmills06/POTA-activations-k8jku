@@ -17750,7 +17750,7 @@
 {"reference": "US-7563", "name": "Black River Recreation Site", "latitude": 32.096, "longitude": -104.469, "grid": "DM72sc", "locationDesc": "US-NM", "active": true},
 {"reference": "US-7564", "name": "Riverton Wildlife Management Area", "latitude": 40.7093, "longitude": -95.5773, "grid": "EN20fr", "locationDesc": "US-IA", "active": true},
 {"reference": "US-7565", "name": "AEDC and Woods Reservoir Wildlife Management Area", "latitude": 35.3587, "longitude": -86.1837, "grid": "EM65vi", "locationDesc": "US-TN", "active": true},
-{"reference": "US-7566", "name": "Arnold Hollow Wildlife Management Area", "latitude": 35.2741, "longitude": -87.934, "grid": "EM65ag", "locationDesc": "US-TN", "active": true},
+{"reference": "US-7566", "name": "Arnold Hollow Wildlife Management Area", "latitude": 35.2741, "longitude": -87.934, "grid": "EM65ag", "locationDesc": "US-TN", "active": false},
 {"reference": "US-7567", "name": "Bark Camp Barrens Wildlife Management Area", "latitude": 35.4757, "longitude": -85.975, "grid": "EM75al", "locationDesc": "US-TN", "active": true},
 {"reference": "US-7568", "name": "Barkley Wildlife Management Area", "latitude": 36.5126, "longitude": -87.8333, "grid": "EM66cm", "locationDesc": "US-TN", "active": true},
 {"reference": "US-7569", "name": "Beason Creek Wildlife Management Area", "latitude": 35.2394, "longitude": -88.3157, "grid": "EM55uf", "locationDesc": "US-TN", "active": true},
