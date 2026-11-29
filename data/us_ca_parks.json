@@ -11587,6 +11587,8 @@
 {"reference": "US-13671", "name": "Capulin Springs National Recreation Area", "latitude": 35.2163, "longitude": -106.416, "grid": "DM65tf", "locationDesc": "US-NM", "active": true},
 {"reference": "US-13672", "name": "Balsam Glade National Recreation Area", "latitude": 35.2136, "longitude": -106.409, "grid": "DM65tf", "locationDesc": "US-NM", "active": true},
 {"reference": "US-13673", "name": "Chimney Point State Historic Site", "latitude": 44.036, "longitude": -73.4197, "grid": "FN34ga", "locationDesc": "US-VT", "active": true},
+{"reference": "US-13674", "name": "Crow Creek Wildlife Management Area", "latitude": 36.8451, "longitude": -85.2013, "grid": "EM76ju", "locationDesc": "US-KY", "active": true},
+{"reference": "US-13675", "name": "Muddygut Wildlife Management Area", "latitude": 37.8946, "longitude": -82.6933, "grid": "EM87pv", "locationDesc": "US-KY", "active": true},
 {"reference": "US-1368", "name": "Lackawanna State Park", "latitude": 41.5644, "longitude": -75.7084, "grid": "FN21dn", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1369", "name": "Laurel Hill State Park", "latitude": 39.9984, "longitude": -79.2395, "grid": "FM09jx", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1370", "name": "Laurel Mountain State Park", "latitude": 40.1635, "longitude": -79.1651, "grid": "FN00kd", "locationDesc": "US-PA", "active": true},
