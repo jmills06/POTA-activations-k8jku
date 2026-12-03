@@ -13718,7 +13718,7 @@
 {"reference": "US-3491", "name": "Lake Wanahoo State Recreation Area", "latitude": 41.2464, "longitude": -96.6192, "grid": "EN11qf", "locationDesc": "US-NE", "active": true},
 {"reference": "US-3492", "name": "Willa Cather Memorial Prairie State Historic Site", "latitude": 40.0039, "longitude": -98.5229, "grid": "EN00ra", "locationDesc": "US-NE", "active": true},
 {"reference": "US-3493", "name": "Nine Mile Prairie National Historical Park", "latitude": 40.8717, "longitude": -96.8056, "grid": "EN10ou", "locationDesc": "US-NE", "active": true},
-{"reference": "US-3494", "name": "Albert and Bessie Kronkosky State Conservation Area", "latitude": 29.74, "longitude": -98.8371, "grid": "EL09nr", "locationDesc": "US-TX", "active": false},
+{"reference": "US-3494", "name": "Albert & Bessie Kronkosky State Natural Area", "latitude": 29.74, "longitude": -98.8371, "grid": "EL09nr", "locationDesc": "US-TX", "active": true},
 {"reference": "US-3495", "name": "Battleship Texas State Historic Site", "latitude": 29.7563, "longitude": -95.0897, "grid": "EL29ks", "locationDesc": "US-TX", "active": false},
 {"reference": "US-3496", "name": "Davis Hill State Park", "latitude": 30.3173, "longitude": -94.8171, "grid": "EM20oh", "locationDesc": "US-TX", "active": true},
 {"reference": "US-3497", "name": "Devil's Sinkhole State Conservation Area", "latitude": 30.0575, "longitude": -100.109, "grid": "DM90wb", "locationDesc": "US-TX", "active": true},
