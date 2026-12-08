@@ -43,6 +43,23 @@ jobs:
         with:
           path: '.'
 
+      # GitHub's Pages backend sometimes fails with "Deployment failed, try
+      # again later" or can't see the artifact that was just uploaded. Both
+      # clear up on their own, so try once more after a pause before failing.
       - name: Deploy
-        id: deployment
+        id: deploy_first
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying deploy
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy (retry)
+        id: deploy_retry
+        if: steps.deploy_first.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Record page URL
+        id: deployment
+        run: echo "page_url=${{ steps.deploy_first.outputs.page_url || steps.deploy_retry.outputs.page_url }}" >> "$GITHUB_OUTPUT"
