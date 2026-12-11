@@ -12149,7 +12149,7 @@
 {"reference": "US-1911", "name": "Ponce De Leon Springs State Park", "latitude": 30.7211, "longitude": -85.9311, "grid": "EM70ar", "locationDesc": "US-FL", "active": true},
 {"reference": "US-1912", "name": "Rainbow Springs State Park", "latitude": 29.1032, "longitude": -82.4374, "grid": "EL89sc", "locationDesc": "US-FL", "active": true},
 {"reference": "US-1913", "name": "Ravine Gardens State Park", "latitude": 29.6341, "longitude": -81.646, "grid": "EL99ep", "locationDesc": "US-FL", "active": true},
-{"reference": "US-1914", "name": "Sebastian Inlet State Park", "latitude": 27.8522, "longitude": -80.448, "grid": "EL97su", "locationDesc": "US-FL", "active": true},
+{"reference": "US-1914", "name": "Sebastian Inlet State Park", "latitude": 27.856, "longitude": -80.4512, "grid": "EL97su", "locationDesc": "US-FL", "active": true},
 {"reference": "US-1915", "name": "Silver Springs State Park", "latitude": 29.2128, "longitude": -82.0543, "grid": "EL89xf", "locationDesc": "US-FL", "active": true},
 {"reference": "US-1916", "name": "Skyway Fishing Pier State Park", "latitude": 27.6323, "longitude": -82.6659, "grid": "EL87qp", "locationDesc": "US-FL", "active": true},
 {"reference": "US-1917", "name": "St. Andrews State Park", "latitude": 30.1399, "longitude": -85.7426, "grid": "EM70dd", "locationDesc": "US-FL", "active": true},
