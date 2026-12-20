@@ -2778,5 +2778,25 @@
         "data": 0,
         "phone": 29,
         "total": 29
+    },
+    {
+        "date": "2026-12-19",
+        "reference": "US-6705",
+        "park": "Holly Wildlife Unit of Holly State Recreation Area",
+        "location": "US-MI",
+        "cw": 0,
+        "data": 0,
+        "phone": 75,
+        "total": 75
+    },
+    {
+        "date": "2026-12-19",
+        "reference": "US-3313",
+        "park": "Holly State Recreation Area",
+        "location": "US-MI",
+        "cw": 0,
+        "data": 0,
+        "phone": 75,
+        "total": 75
     }
 ]
