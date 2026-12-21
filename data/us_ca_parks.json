@@ -11610,6 +11610,7 @@
 {"reference": "US-13692", "name": "Leer and Griffen Creek State Fish and Wildlife Area", "latitude": 44.5688, "longitude": -89.178, "grid": "EN54jn", "locationDesc": "US-WI", "active": true},
 {"reference": "US-13693", "name": "St. Francis Sunken Lands Water Trail State Trail", "latitude": 35.6027, "longitude": -90.462, "grid": "EM45so", "locationDesc": "US-AR", "active": true},
 {"reference": "US-13694", "name": "Ramsey Grove State Park", "latitude": 33.4771, "longitude": -79.2902, "grid": "FM03il", "locationDesc": "US-SC", "active": true},
+{"reference": "US-13695", "name": "Blaine Preserve Scientific Reserve", "latitude": 45.1389, "longitude": -93.1767, "grid": "EN35jd", "locationDesc": "US-MN", "active": true},
 {"reference": "US-1370", "name": "Laurel Mountain State Park", "latitude": 40.1635, "longitude": -79.1651, "grid": "FN00kd", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1371", "name": "Laurel Ridge State Park", "latitude": 39.9573, "longitude": -79.3634, "grid": "FM09hw", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1372", "name": "Laurel Summit State Park", "latitude": 40.1184, "longitude": -79.1762, "grid": "FN00jc", "locationDesc": "US-PA", "active": true},
