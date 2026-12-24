@@ -10640,7 +10640,7 @@
 {"reference": "US-12810", "name": "Choice Wildlife Management Area", "latitude": 43.6619, "longitude": -91.7558, "grid": "EN43cp", "locationDesc": "US-MN", "active": true},
 {"reference": "US-12811", "name": "Beaver Creek Wildlife Management Area", "latitude": 43.5341, "longitude": -92.4043, "grid": "EN33tm", "locationDesc": "US-MN", "active": true},
 {"reference": "US-12812", "name": "Root River Wildlife Management Area", "latitude": 43.7689, "longitude": -91.3438, "grid": "EN43hs", "locationDesc": "US-MN", "active": true},
-{"reference": "US-12813", "name": "Thorpe Wildlife Management Area", "latitude": 44.1485, "longitude": -91.7926, "grid": "EN44cd", "locationDesc": "US-MN", "active": true},
+{"reference": "US-12813", "name": "Thorpe Wildlife Management Area", "latitude": 44.1495, "longitude": -91.7994, "grid": "EN44cd", "locationDesc": "US-MN", "active": true},
 {"reference": "US-12814", "name": "Devil's River State Natural Area", "latitude": 29.9401, "longitude": -100.97, "grid": "DL99mw", "locationDesc": "US-TX", "active": false},
 {"reference": "US-12815", "name": "Sagebrush Flat State Wildlife Area", "latitude": 47.4836, "longitude": -119.684, "grid": "DN07dl", "locationDesc": "US-WA", "active": true},
 {"reference": "US-12816", "name": "Sand Mountain National Recreation Area", "latitude": 39.309, "longitude": -118.4, "grid": "DM09th", "locationDesc": "US-NV", "active": true},
