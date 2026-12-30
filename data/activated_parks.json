@@ -1,11 +1,99 @@
 [
     {
+        "reference": "CA-0067",
+        "name": "Point Pelee",
+        "latitude": 41.9776,
+        "longitude": -82.5184,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "National Park"
+    },
+    {
+        "reference": "CA-0094",
+        "name": "St. Clair",
+        "latitude": 42.3694,
+        "longitude": -82.4031,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "National Wildlife Area"
+    },
+    {
+        "reference": "CA-0174",
+        "name": "Cedar Creek",
+        "latitude": 42.0427,
+        "longitude": -82.8302,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-0182",
+        "name": "Clear Creek Forest",
+        "latitude": 42.4519,
+        "longitude": -81.6989,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-0240",
+        "name": "John E. Pearce",
+        "latitude": 42.605,
+        "longitude": -81.4448,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-0328",
+        "name": "Ojibway Prairie",
+        "latitude": 42.2575,
+        "longitude": -83.0699,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-0368",
+        "name": "Rondeau",
+        "latitude": 42.2808,
+        "longitude": -81.8432,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-0434",
+        "name": "Wheatley",
+        "latitude": 42.074,
+        "longitude": -82.4422,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-1599",
+        "name": "South Point Trail (Rondeau)",
+        "latitude": 42.263,
+        "longitude": -81.8468,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Provincial Park"
+    },
+    {
+        "reference": "CA-4853",
+        "name": "Battle Hill",
+        "latitude": 42.6942,
+        "longitude": -81.7056,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "National Historic Site"
+    },
+    {
         "reference": "CA-4865",
         "name": "Fort Malden",
         "latitude": 42.108,
         "longitude": -83.1126,
         "locationDesc": "CA-ON",
         "parktypeDesc": "National Historic Site"
+    },
+    {
+        "reference": "CA-5082",
+        "name": "The Trans Canada Trail",
+        "latitude": 46.861,
+        "longitude": -52.9446,
+        "locationDesc": "CA-AB,CA-BC,CA-MB,CA-NB,CA-NL,CA-NS,CA-NT,CA-NU,CA-ON,CA-PE,CA-QC,CA-SK,CA-YT",
+        "parktypeDesc": "National Scenic Trail"
     },
     {
         "reference": "CA-5290",
@@ -16,12 +104,36 @@
         "parktypeDesc": "National Historic Site"
     },
     {
+        "reference": "CA-5292",
+        "name": "Amherstburg Navy Yard",
+        "latitude": 42.1023,
+        "longitude": -83.1139,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "National Historic Site"
+    },
+    {
+        "reference": "CA-5299",
+        "name": "Buxton Settlement",
+        "latitude": 42.3056,
+        "longitude": -82.2205,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "National Historic Site"
+    },
+    {
         "reference": "CA-5308",
         "name": "Hough House",
         "latitude": 42.1072,
         "longitude": -83.1135,
         "locationDesc": "CA-ON",
         "parktypeDesc": "National Historic Site"
+    },
+    {
+        "reference": "CA-5541",
+        "name": "E.M. Warwick",
+        "latitude": 42.5706,
+        "longitude": -81.5303,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
     },
     {
         "reference": "CA-5669",
@@ -36,6 +148,54 @@
         "name": "Devonwood",
         "latitude": 42.262,
         "longitude": -82.9807,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6212",
+        "name": "Big Bend",
+        "latitude": 42.6467,
+        "longitude": -81.7081,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6363",
+        "name": "Kopegaron Woods",
+        "latitude": 42.0795,
+        "longitude": -82.4923,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6364",
+        "name": "Tremblay Beach",
+        "latitude": 42.3077,
+        "longitude": -82.5185,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6365",
+        "name": "Ruscom Shores",
+        "latitude": 42.3024,
+        "longitude": -82.6035,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6370",
+        "name": "John R. Park Homestead",
+        "latitude": 41.996,
+        "longitude": -82.8491,
+        "locationDesc": "CA-ON",
+        "parktypeDesc": "Conservation Area"
+    },
+    {
+        "reference": "CA-6371",
+        "name": "Cedar Creek",
+        "latitude": 42.0288,
+        "longitude": -82.824,
         "locationDesc": "CA-ON",
         "parktypeDesc": "Conservation Area"
     },
