@@ -7511,7 +7511,7 @@
 {"reference": "US-0949", "name": "Muir Woods National Monument", "latitude": 37.8922, "longitude": -122.572, "grid": "CM87rv", "locationDesc": "US-CA", "active": true},
 {"reference": "US-0950", "name": "Natural Bridges National Monument", "latitude": 37.604, "longitude": -110.005, "grid": "DM47xo", "locationDesc": "US-UT", "active": true},
 {"reference": "US-0951", "name": "Navajo National Monument", "latitude": 36.682, "longitude": -110.533, "grid": "DM46rq", "locationDesc": "US-AZ", "active": true},
-{"reference": "US-0952", "name": "Ocmulgee National Monument", "latitude": 32.8396, "longitude": -83.6034, "grid": "EM82eu", "locationDesc": "US-GA", "active": true},
+{"reference": "US-0952", "name": "Ocmulgee Mounds National Park", "latitude": 32.8396, "longitude": -83.6034, "grid": "EM82eu", "locationDesc": "US-GA", "active": true},
 {"reference": "US-0953", "name": "Oregon Caves National Monument", "latitude": 42.0983, "longitude": -123.409, "grid": "CN82hc", "locationDesc": "US-OR", "active": true},
 {"reference": "US-0954", "name": "Organ Pipe Cactus National Monument", "latitude": 32.0878, "longitude": -112.906, "grid": "DM32nc", "locationDesc": "US-AZ", "active": true},
 {"reference": "US-0955", "name": "Petroglyph National Monument", "latitude": 35.1389, "longitude": -106.711, "grid": "DM65pd", "locationDesc": "US-NM", "active": true},
