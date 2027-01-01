@@ -3058,5 +3058,15 @@
         "data": 0,
         "phone": 12,
         "total": 12
+    },
+    {
+        "date": "2026-12-31",
+        "reference": "US-3324",
+        "park": "Proud Lake State Recreation Area",
+        "location": "US-MI",
+        "cw": 0,
+        "data": 0,
+        "phone": 47,
+        "total": 47
     }
 ]
