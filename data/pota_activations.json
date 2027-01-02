@@ -3068,5 +3068,15 @@
         "data": 0,
         "phone": 47,
         "total": 47
+    },
+    {
+        "date": "2027-01-01",
+        "reference": "US-3313",
+        "park": "Holly State Recreation Area",
+        "location": "US-MI",
+        "cw": 0,
+        "data": 21,
+        "phone": 10,
+        "total": 31
     }
 ]

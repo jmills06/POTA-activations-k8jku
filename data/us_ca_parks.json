@@ -11627,6 +11627,7 @@
 {"reference": "US-13708", "name": "Samish River State Wildlife Area", "latitude": 48.5534, "longitude": -122.465, "grid": "CN88sn", "locationDesc": "US-WA", "active": true},
 {"reference": "US-13709", "name": "Bald Knob State Nature Preserve", "latitude": 36.9979, "longitude": -79.8717, "grid": "FM06bx", "locationDesc": "US-VA", "active": true},
 {"reference": "US-1371", "name": "Laurel Ridge State Park", "latitude": 39.9573, "longitude": -79.3634, "grid": "FM09hw", "locationDesc": "US-PA", "active": true},
+{"reference": "US-13710", "name": "Holy Ground Battlefield Park National Recreation Area", "latitude": 32.3483, "longitude": -86.6871, "grid": "EM62pi", "locationDesc": "US-AL", "active": true},
 {"reference": "US-1372", "name": "Laurel Summit State Park", "latitude": 40.1184, "longitude": -79.1762, "grid": "FN00jc", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1373", "name": "Lehigh Gorge State Park", "latitude": 40.875, "longitude": -75.7448, "grid": "FN20dv", "locationDesc": "US-PA", "active": true},
 {"reference": "US-1374", "name": "Leonard Harrison State Park", "latitude": 41.6963, "longitude": -77.4547, "grid": "FN11gq", "locationDesc": "US-PA", "active": true},
